@@ -1,0 +1,10 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+-r requirements.txt
+
+mock-alchemy~=0.3.0
+pre-commit~=4.7.0
+pytest~=9.2.0
+pytest-cov~=7.1.0
+pytest-mock~=3.17.0
+pylint~=4.2.0
+testcontainers~=4.15.0

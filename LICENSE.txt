@@ -1,0 +1,76 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+PolyForm Noncommercial License 1.0.0
+
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
+
+Copyright © 2026 Toni Akinjiola
+
+Acceptance
+In order to get any license under these terms, you must agree to them as both
+strict obligations and conditions to all your licenses.
+
+Copyright License
+The licensor grants you a copyright license for the software to do everything
+you might do with the software that would otherwise infringe the licensor's
+copyright in it, for any permitted purpose. However, you may only distribute
+the software according to the distribution rules below.
+
+Permitted Purpose
+A permitted purpose is any purpose that is not a commercial purpose.
+
+Commercial Purpose
+A commercial purpose is any purpose that is aimed at creating commercial
+advantage or monetary compensation, including:
+
+  1. using the software in business, trade, or commerce
+  2. using the software to provide services to others for a fee
+  3. using the software to operate commercial trading, fund management, or investment activities
+  4. charging for copies of the software
+
+Distribution
+You may distribute copies or modifications of the software only under these
+terms:
+
+  1. You must distribute copies or modifications under these terms, with this
+     license text included verbatim.
+  2. You must not take away or restrict any permissions granted to others under
+     these terms.
+  3. You must give prominent notice with each copy of the software that it is
+     governed by this license, and where to find this license text.
+  4. You must pass on all notices about this license and copyrights to the
+     software that you received with the software.
+
+Notices
+You must give each recipient of the software a copy of this license and all
+copyright, trademark, and patent notices that you received with the software.
+
+Patent License
+The licensor grants you a patent license for the software to make, have made,
+use, and sell the software, but only for permitted purposes.
+
+Fair Use
+You may have "fair use" or other similar rights in the software that cannot be
+limited by this license. Nothing in this license limits those rights.
+
+No Other Rights
+These terms do not grant any right or license not expressly granted by them,
+including any right or license under the licensor's trademarks.
+
+No Warranty
+As far as the law allows, the software comes as is, without any warranty or
+condition, and the licensor will not be liable to you for any damages arising out
+of these terms or the use or nature of the software, under any kind of legal
+claim.
+
+Defensive Termination
+If you make any claim against the licensor for patent infringement on the
+software, this license terminates immediately.
+
+Automatic Termination
+If you fail to follow these terms, your license terminates immediately. If you
+cure your failure within 30 days of first becoming aware of it, your license will
+be reinstated.
+
+Licensing Inquiries
+For commercial licensing, institutional partnerships, or permissions outside the
+scope of this license, contact the copyright holder.
